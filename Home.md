@@ -8,3 +8,4 @@
 # Topics
 
 * [[Network Connectivity Testing]]
+* [[Intro to Packet Tracer]]
