@@ -9,3 +9,4 @@
 
 * [[Network Connectivity Testing]]
 * [[Intro to Packet Tracer]]
+* [[Observing LAN Activity]]
