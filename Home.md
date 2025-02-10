@@ -7,8 +7,15 @@
 
 # Topics
 
+### 1
 * [[Network Connectivity Testing]]
+### 2
 * [[Intro to Packet Tracer]]
 * [[Observing LAN Activity]]
+### 3
 * [[ARP Observation]]
 * [[Exploring Broadcast Domains]]
+### 4
+* [[Observing ARP in Packet Tracer]]
+* [[Simple Routing Lab]]
+* [[Simple 2-Network Packet Tracer Lab]]
