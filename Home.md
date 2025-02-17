@@ -19,3 +19,5 @@
 * [[Observing ARP in Packet Tracer]]
 * [[Simple Routing Lab]]
 * [[Simple 2-Network Packet Tracer Lab]]
+### 5
+* [[Routing Lab]]
