@@ -21,3 +21,6 @@
 * [[Simple 2-Network Packet Tracer Lab]]
 ### 5
 * [[Routing Lab]]
+### 6
+* 6-1 Quiz, no lab
+* [[Classful Subnetting]]
