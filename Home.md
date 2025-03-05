@@ -24,3 +24,5 @@
 ### 6
 * 6-1 Quiz, no lab
 * [[Classful Subnetting]]
+### 7
+* [[VLSM]]
