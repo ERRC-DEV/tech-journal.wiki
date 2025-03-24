@@ -26,3 +26,6 @@
 * [[Classful Subnetting]]
 ### 7
 * [[VLSM]]
+### 9
+* [[Static Routing in Packet Tracer]]
+* [[Static Routing Lab]]
