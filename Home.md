@@ -29,3 +29,5 @@
 ### 9
 * [[Static Routing in Packet Tracer]]
 * [[Static Routing Lab]]
+### 10
+* [[RIP Configuration in Packet Tracer]]
