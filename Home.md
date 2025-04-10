@@ -31,3 +31,6 @@
 * [[Static Routing Lab]]
 ### 10
 * [[RIP Configuration in Packet Tracer]]
+### 11
+* [[VLANs in Packet Tracer]]
+* [[Router on a Stick in Packet Tracer]]
