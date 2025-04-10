@@ -6,7 +6,11 @@ enter the cli and make sure it says Router#
 
 Enter the following commands:
 config t
+
 `interface FastEthernet[X]/0.[VLAN NUMBER]`
+
 `no encapsulation dot1Q [VLAN NUMBER] native`
+
 `encapsulation dot1Q [VLAN NUMBER]`
+
 `ip address [DEFAULT GATEWAY ADDRESS] [SUBNET MASK]`
