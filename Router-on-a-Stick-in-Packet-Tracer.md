@@ -5,6 +5,7 @@ To connect back to the switch, you need to reconfigure the sub-interfaces
 enter the cli and make sure it says Router#
 
 Enter the following commands:
+
 config t
 
 `interface FastEthernet[X]/0.[VLAN NUMBER]`
