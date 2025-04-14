@@ -12,3 +12,5 @@ Network setup configured like so:
 
 ![{A90FA393-CFB0-4696-BFFB-51E9BB67DDB5}](https://github.com/user-attachments/assets/76104718-add9-4bc2-90c0-02534ad2cce0)
 
+Wireless set to N only. Network named "Ethan's Net"
+AAA
