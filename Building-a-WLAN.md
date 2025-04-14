@@ -4,11 +4,11 @@ Part 1: Configuring wireless router
 
 Enter GUI and set connection type to static IP
 
-Internet setup configured like so
+Internet setup configured like so:
 
 ![{EC51CAF4-EF4D-4923-9428-A597EFC4984F}](https://github.com/user-attachments/assets/cf4da646-94fe-4a08-8f23-1409c51142a2)
 
-Network setup configured like so
+Network setup configured like so:
 
 ![{A90FA393-CFB0-4696-BFFB-51E9BB67DDB5}](https://github.com/user-attachments/assets/76104718-add9-4bc2-90c0-02534ad2cce0)
 
