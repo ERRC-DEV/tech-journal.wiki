@@ -38,4 +38,7 @@ Router 0 configured according to the IP address table. WebServer also configured
 
 Link Router 0 to Wireless Router0's INTERNET PORT
 
-Set up Router0 Static Routing
+ERROR:
+Connection is not going back to the computers from the server
+Connection does not pass from Router 0 to Wireless Router 0
+
