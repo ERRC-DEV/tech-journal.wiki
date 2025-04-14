@@ -1,5 +1,7 @@
 # Lab notes for lab 12-2
 
+
+
 ##  Part 1: Configuring wireless router
 
 Enter GUI and set connection type to static IP
@@ -16,3 +18,14 @@ Wireless set to N only. Network named "Ethan's Net"
 
 WPA2 Personal security mode. Passphrase set to "Ialsolikechocolate"
 
+
+
+## Part 2: Configure a wireless client
+
+Create new PC Wireless profile on the PC called "Wireless Access"
+
+Enter name of network and choose "Get settings automatically (DHCP)"
+
+Choose WPA2 Personal and enter passphrase. Then save and connect to the network
+
+### Repeat with other laptops
