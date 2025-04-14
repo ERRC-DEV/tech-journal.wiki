@@ -28,4 +28,9 @@ Enter name of network and choose "Get settings automatically (DHCP)"
 
 Choose WPA2 Personal and enter passphrase. Then save and connect to the network
 
+![{6CBD7197-B123-4202-8062-22938CFCEB52}](https://github.com/user-attachments/assets/7eae64bf-9f3e-4c75-88c2-a5bfb9a5dcac)
+
 ### Repeat with other laptops
+
+## Part 3: Connect to wired router and web server
+
