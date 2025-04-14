@@ -34,3 +34,8 @@ Choose WPA2 Personal and enter passphrase. Then save and connect to the network
 
 ## Part 3: Connect to wired router and web server
 
+Router 0 configured according to the IP address table. WebServer also configured according to the IP address table
+
+Link Router 0 to Wireless Router0's INTERNET PORT
+
+Set up Router0 Static Routing
