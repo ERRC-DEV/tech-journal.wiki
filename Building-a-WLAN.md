@@ -1,6 +1,6 @@
 Lab notes for lab 12-2
 
-Part 1: Configuring wireless router
+# Part 1: Configuring wireless router
 
 Enter GUI and set connection type to static IP
 
