@@ -38,7 +38,6 @@ Router 0 configured according to the IP address table. WebServer also configured
 
 Link Router 0 to Wireless Router0's INTERNET PORT
 
-ERROR:
-Connection is not going back to the computers from the server
-Connection does not pass from Router 0 to Wireless Router 0
+
+![{10E27601-0B84-4AB6-ACD5-674B9296F8A3}](https://github.com/user-attachments/assets/0dca8d41-4a84-4b61-8371-9c6fc0c125b0)
 
