@@ -17,6 +17,6 @@ Changing to Spot the Difference
 - Add the missing route
 - Ping is now successful
 
-![image](https://github.com/user-attachments/assets/96e8d179-d33c-46ca-be76-3d6a36de6172)
+![image](https://github.com/user-attachments/assets/e3ba7cf8-279e-4a15-a236-6734733e4f7d)
 
 Problem solved
