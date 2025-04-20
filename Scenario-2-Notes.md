@@ -3,8 +3,7 @@ Desired result: Foster should be able to ping Skiff
 ### Gathering information
 Bottom Up approach
 - All cables are connected to ports
-- Switches are all properly connected to endpoints
-- Router connection to switch has issues.
+- Cannot ping router from Skiff
 - Is the port on?
 - NO
 - Turn port on.
